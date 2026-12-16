@@ -1,0 +1,6 @@
+{
+  "name": "TPC-Hallenge",
+  "description": "Plataforma educacional para geração e avaliação determinística de exercícios SQL com benchmark TPC-H e LLM",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
